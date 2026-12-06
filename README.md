@@ -517,6 +517,8 @@ Single-file HTML con CSS esterno (`ardy-michela-app.css`).
   toggle "🔍 Ricerca avanzata"** con legenda colori + ricerca testo. Lo stato conclusivo
   **CONSEGNATO** è trattato come **archivio implicito**: esce dalla lista normale e si
   richiama col pulsante **📦 Archivio** (in cima alla lista) o dal chip ARCHIVIO
+- **Data di arrivo** a destra del nome in lista (`leadDataArrivo()`, da `clienti.created_at`):
+  `gg/mm`, con l'anno solo se diverso dal corrente; data e ora complete nel tooltip
 - **Badge 💬 ha risposto**: sui clienti che hanno scritto (WA o chat sito) nelle ultime 48h e di
   cui non è ancora stata aperta la conversazione. Calcolato in `ardy-crm-api.php` (2 query aggregate
   su `web_messaggi`/`wa_messaggi` vs marker `conversazione_letta_at`); si spegne aprendo la sezione 💬

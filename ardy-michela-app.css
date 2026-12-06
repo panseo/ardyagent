@@ -340,6 +340,16 @@
     font-size: 10px;
   }
 
+  /* Data di arrivo del lead, spinta a destra sulla riga del nome */
+  .lead-data {
+    margin-left: auto;
+    padding-left: 8px;
+    flex: 0 0 auto;
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    color: var(--text-dim);
+  }
+
   /* LOADING / EMPTY */
   .list-message {
     padding: 40px 20px;
